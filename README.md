@@ -2,11 +2,11 @@
 
 **`Software Engineer`**
 
-Sou um desenvolvedor apaixonado por transformar ideias em soluções digitais que entregam valor real aos usuários. Atualmente curso **Análise e Desenvolvimento de Sistemas na FIAP**, onde desenvolvo projetos práticos e fortaleço meus conhecimentos em arquitetura de software, desenvolvimento Full Stack e bancos de dados.
+Sou um desenvolvedor apaixonado por transformar ideias em soluções digitais que entregam valor real aos usuários. Atualmente atuo como **Estagiário de Engenharia de Software na XP Inc.** e curso **Análise e Desenvolvimento de Sistemas na FIAP**, onde desenvolvo projetos práticos e fortaleço meus conhecimentos em arquitetura de software, desenvolvimento Full Stack e bancos de dados.
 
-Minha trajetória é construída através do aprendizado contínuo e da aplicação prática. Tenho experiência no desenvolvimento de interfaces modernas, aplicações web responsivas e APIs utilizando o ecossistema React e Java, sempre buscando escrever código limpo, escalável e de fácil manutenção.
+Minha trajetória é construída através do aprendizado contínuo e da aplicação prática. Tenho experiência no desenvolvimento de interfaces modernas, aplicações web responsivas e APIs escaláveis utilizando o ecossistema **React**, **Java (Spring Boot)** e **C# (.NET)**, sempre buscando escrever código limpo, resiliente e de fácil manutenção.
 
-Meu objetivo é evoluir constantemente como engenheiro de software, construindo soluções que unem qualidade técnica, boa experiência do usuário e impacto no negócio.
+Meu objetivo é evoluir constantemente como engenheiro de software, construindo soluções de alta performance que unem qualidade técnica, boa experiência do usuário e impacto direto no negócio.
 
 ---
 
@@ -26,6 +26,8 @@ Meu objetivo é evoluir constantemente como engenheiro de software, construindo 
 
 ### ⚙️ Back-end
 
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 
@@ -50,24 +52,13 @@ Meu objetivo é evoluir constantemente como engenheiro de software, construindo 
 
 ---
 
-# 💻 Stack Principal
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="42"/>
-</p>
-
----
-
 # 📂 O que você encontra aqui
 
 Os repositórios deste perfil representam minha evolução como desenvolvedor e reúnem projetos focados em:
 
 - 🚀 Desenvolvimento Full Stack
 - ⚛️ Aplicações com React e TypeScript
-- ☕ APIs REST utilizando Java e Spring Boot
+- ☕ APIs REST
 - 🗄️ Banco de Dados SQL e NoSQL
 - 🔗 Integração com APIs externas
 - 📱 Interfaces responsivas e acessíveis
@@ -90,7 +81,7 @@ Os repositórios deste perfil representam minha evolução como desenvolvedor e 
 # 🎯 Atualmente
 
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas** na **FIAP**
-- ☕ Aprofundando conhecimentos em **Java** e **Spring Boot**
+- ☕ Aprofundando conhecimentos em **C#** e **.NET**
 - ⚛️ Desenvolvendo aplicações com **React** e **TypeScript**
 - 🗄️ Trabalhando com **PostgreSQL**, **MySQL** e **MongoDB**
 - 💡 Evoluindo diariamente como **Software Engineer**
